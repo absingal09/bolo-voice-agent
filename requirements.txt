@@ -1,0 +1,11 @@
+anthropic>=2.25
+httpx>=0.29
+pillow>=13
+python-dotenv>=1.2
+websockets>=17
+mss>=10
+numpy>=2
+comtypes>=1.4
+sounddevice>=0.5
+pysilero-vad>=3
+pytest

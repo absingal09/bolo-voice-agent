@@ -1,0 +1,1121 @@
+[
+  {
+    "clip": "e2e_downloads",
+    "system": "agent",
+    "heard": "Click the downloads button.",
+    "received": [
+      "Downloads"
+    ],
+    "correct": true,
+    "clean": true,
+    "latency_ms": 447.29209993965924,
+    "actions": [
+      "click button \"Downloads\""
+    ],
+    "problems": [],
+    "retries": 0,
+    "screen_age_ms": 13,
+    "steps_ms": {
+      "paused": 101,
+      "transcript": 194,
+      "infer_start": 153,
+      "first_action": 370,
+      "released": 370,
+      "acted": 394
+    }
+  },
+  {
+    "clip": "e2e_settings",
+    "system": "agent",
+    "heard": "Go to settings.",
+    "received": [
+      "Settings"
+    ],
+    "correct": true,
+    "clean": true,
+    "latency_ms": 491.1386000458151,
+    "actions": [
+      "click button \"Settings\""
+    ],
+    "problems": [],
+    "retries": 0,
+    "screen_age_ms": 80,
+    "steps_ms": {
+      "paused": 106,
+      "transcript": 204,
+      "infer_start": 123,
+      "first_action": 474,
+      "released": 474,
+      "acted": 487
+    }
+  },
+  {
+    "clip": "e2e_dark",
+    "system": "agent",
+    "heard": "Turn on dark mode.",
+    "received": [
+      "Dark mode"
+    ],
+    "correct": true,
+    "clean": true,
+    "latency_ms": 361.8608999531716,
+    "actions": [
+      "click checkbox \"Dark mode\""
+    ],
+    "problems": [],
+    "retries": 0,
+    "screen_age_ms": 58,
+    "steps_ms": {
+      "paused": 99,
+      "transcript": 194,
+      "infer_start": 158,
+      "first_action": 349,
+      "released": 349,
+      "acted": 360
+    }
+  },
+  {
+    "clip": "e2e_saveas",
+    "system": "agent",
+    "heard": "Save this under a different name.",
+    "received": [
+      "Save As"
+    ],
+    "correct": true,
+    "clean": true,
+    "latency_ms": 371.4284000452608,
+    "actions": [
+      "click button \"Save As\""
+    ],
+    "problems": [],
+    "retries": 0,
+    "screen_age_ms": 15,
+    "steps_ms": {
+      "paused": 105,
+      "transcript": 226,
+      "infer_start": 166,
+      "first_action": 330,
+      "released": 330,
+      "acted": 338
+    }
+  },
+  {
+    "clip": "e2e_type",
+    "system": "agent",
+    "heard": "Type \"Hello World\" in the search box.",
+    "received": [
+      "Hello Wor",
+      "Hello Worl",
+      "Hello World"
+    ],
+    "correct": true,
+    "clean": true,
+    "latency_ms": 395.13760001864284,
+    "actions": [
+      "click textbox \"Search\"",
+      "typed \"Hello World\""
+    ],
+    "problems": [],
+    "retries": 0,
+    "screen_age_ms": 46,
+    "steps_ms": {
+      "paused": 108,
+      "transcript": 256,
+      "infer_start": 186,
+      "first_action": 296,
+      "released": 296,
+      "acted": 315
+    }
+  },
+  {
+    "clip": "e2e_next",
+    "system": "agent",
+    "heard": "Go to the next page.",
+    "received": [
+      "Next"
+    ],
+    "correct": true,
+    "clean": true,
+    "latency_ms": 489.22950006090105,
+    "actions": [
+      "click button \"Next\""
+    ],
+    "problems": [],
+    "retries": 0,
+    "screen_age_ms": 70,
+    "steps_ms": {
+      "paused": 106,
+      "transcript": 226,
+      "infer_start": 113,
+      "first_action": 272,
+      "released": 409,
+      "acted": 418
+    }
+  },
+  {
+    "clip": "e2e_refresh",
+    "system": "agent",
+    "heard": "Refresh the page.",
+    "received": [
+      "Refresh"
+    ],
+    "correct": true,
+    "clean": true,
+    "latency_ms": 447.0023999456316,
+    "actions": [
+      "click button \"Refresh\""
+    ],
+    "problems": [],
+    "retries": 0,
+    "screen_age_ms": 86,
+    "steps_ms": {
+      "paused": 102,
+      "transcript": 249,
+      "infer_start": 188,
+      "first_action": 379,
+      "released": 379,
+      "acted": 393
+    }
+  },
+  {
+    "clip": "e2e_print",
+    "system": "agent",
+    "heard": "Print this page.",
+    "received": [
+      "Print"
+    ],
+    "correct": true,
+    "clean": true,
+    "latency_ms": 359.7576000029221,
+    "actions": [
+      "click button \"Print\""
+    ],
+    "problems": [],
+    "retries": 0,
+    "screen_age_ms": 42,
+    "steps_ms": {
+      "paused": 106,
+      "transcript": 240,
+      "infer_start": 148,
+      "first_action": 338,
+      "released": 338,
+      "acted": 356
+    }
+  },
+  {
+    "clip": "e2e_back",
+    "system": "agent",
+    "heard": "Take me back.",
+    "received": [
+      "Back"
+    ],
+    "correct": true,
+    "clean": true,
+    "latency_ms": 328.0076999217272,
+    "actions": [
+      "click button \"Back\""
+    ],
+    "problems": [],
+    "retries": 0,
+    "screen_age_ms": 17,
+    "steps_ms": {
+      "paused": 103,
+      "transcript": 195,
+      "infer_start": 160,
+      "first_action": 317,
+      "released": 317,
+      "acted": 328
+    }
+  },
+  {
+    "clip": "e2e_help",
+    "system": "agent",
+    "heard": "I need some help.",
+    "received": [
+      "Help"
+    ],
+    "correct": true,
+    "clean": true,
+    "latency_ms": 400.2743000164628,
+    "actions": [
+      "click button \"Help\""
+    ],
+    "problems": [],
+    "retries": 0,
+    "screen_age_ms": 43,
+    "steps_ms": {
+      "paused": 83,
+      "transcript": 337,
+      "infer_start": 201,
+      "first_action": 376,
+      "released": 376,
+      "acted": 396
+    }
+  },
+  {
+    "clip": "e2e_correction",
+    "system": "agent",
+    "heard": "No wait, Click downloads instead.",
+    "received": [
+      "Settings",
+      "Downloads"
+    ],
+    "correct": true,
+    "clean": false,
+    "latency_ms": 486.96140001993626,
+    "actions": [
+      "click button \"Downloads\""
+    ],
+    "problems": [
+      "can't undo: click button \"Settings\""
+    ],
+    "retries": 0,
+    "screen_age_ms": 32,
+    "steps_ms": {
+      "paused": 111,
+      "transcript": 206,
+      "infer_start": 174,
+      "first_action": 396,
+      "released": 396,
+      "acted": 440
+    }
+  },
+  {
+    "clip": "e2e_downloads",
+    "system": "sequential",
+    "heard": "Click the downloads button.",
+    "received": [
+      "Downloads"
+    ],
+    "correct": true,
+    "clean": true,
+    "latency_ms": 2103.0974999303,
+    "actions": [
+      "click button \"Downloads\""
+    ],
+    "problems": [],
+    "retries": 0,
+    "screen_age_ms": 0.0,
+    "steps_ms": {
+      "paused": 1035,
+      "transcript": 1558,
+      "infer_start": 1634,
+      "first_action": 2039,
+      "released": 2039,
+      "acted": 2054
+    }
+  },
+  {
+    "clip": "e2e_settings",
+    "system": "sequential",
+    "heard": "Go to settings.",
+    "received": [
+      "Settings"
+    ],
+    "correct": true,
+    "clean": true,
+    "latency_ms": 2272.4208999425173,
+    "actions": [
+      "click button \"Settings\""
+    ],
+    "problems": [],
+    "retries": 0,
+    "screen_age_ms": 0.0,
+    "steps_ms": {
+      "paused": 1030,
+      "transcript": 1524,
+      "infer_start": 1618,
+      "first_action": 2256,
+      "released": 2256,
+      "acted": 2269
+    }
+  },
+  {
+    "clip": "e2e_dark",
+    "system": "sequential",
+    "heard": "Turn on dark mode.",
+    "received": [
+      "Dark mode"
+    ],
+    "correct": true,
+    "clean": true,
+    "latency_ms": 1994.7961999569088,
+    "actions": [
+      "click checkbox \"Dark mode\""
+    ],
+    "problems": [],
+    "retries": 0,
+    "screen_age_ms": 0.0,
+    "steps_ms": {
+      "paused": 1035,
+      "transcript": 1478,
+      "infer_start": 1558,
+      "first_action": 1972,
+      "released": 1972,
+      "acted": 1995
+    }
+  },
+  {
+    "clip": "e2e_saveas",
+    "system": "sequential",
+    "heard": "Save this under a different name.",
+    "received": [
+      "Save As"
+    ],
+    "correct": true,
+    "clean": true,
+    "latency_ms": 2123.4612999251112,
+    "actions": [
+      "click button \"Save As\""
+    ],
+    "problems": [],
+    "retries": 0,
+    "screen_age_ms": 0.0,
+    "steps_ms": {
+      "paused": 1034,
+      "transcript": 1584,
+      "infer_start": 1663,
+      "first_action": 2072,
+      "released": 2072,
+      "acted": 2090
+    }
+  },
+  {
+    "clip": "e2e_type",
+    "system": "sequential",
+    "heard": "Type \"Hello World\" in the search box.",
+    "received": [
+      "Hello WorlHello Word",
+      "Hello WorlHello World",
+      "Hello WorlHello Worldd"
+    ],
+    "correct": false,
+    "clean": false,
+    "latency_ms": null,
+    "actions": [
+      "click textbox \"Search\"",
+      "typed \"Hello World\""
+    ],
+    "problems": [],
+    "retries": 0,
+    "screen_age_ms": 0.0,
+    "steps_ms": {
+      "paused": 1039,
+      "transcript": 1477,
+      "infer_start": 1552,
+      "first_action": 1998,
+      "released": 1998,
+      "acted": 2013
+    }
+  },
+  {
+    "clip": "e2e_next",
+    "system": "sequential",
+    "heard": "Go to the next page.",
+    "received": [
+      "Next"
+    ],
+    "correct": true,
+    "clean": true,
+    "latency_ms": 2148.2569000218064,
+    "actions": [
+      "click button \"Next\""
+    ],
+    "problems": [],
+    "retries": 0,
+    "screen_age_ms": 0.0,
+    "steps_ms": {
+      "paused": 1031,
+      "transcript": 1577,
+      "infer_start": 1657,
+      "first_action": 2060,
+      "released": 2060,
+      "acted": 2076
+    }
+  },
+  {
+    "clip": "e2e_refresh",
+    "system": "sequential",
+    "heard": "Refresh the page.",
+    "received": [
+      "Refresh"
+    ],
+    "correct": true,
+    "clean": true,
+    "latency_ms": 1982.6590999728069,
+    "actions": [
+      "click button \"Refresh\""
+    ],
+    "problems": [],
+    "retries": 0,
+    "screen_age_ms": 0.0,
+    "steps_ms": {
+      "paused": 1026,
+      "transcript": 1426,
+      "infer_start": 1501,
+      "first_action": 1911,
+      "released": 1911,
+      "acted": 1929
+    }
+  },
+  {
+    "clip": "e2e_print",
+    "system": "sequential",
+    "heard": "Print this page.",
+    "received": [
+      "Print"
+    ],
+    "correct": true,
+    "clean": true,
+    "latency_ms": 2016.5463000303134,
+    "actions": [
+      "click button \"Print\""
+    ],
+    "problems": [],
+    "retries": 0,
+    "screen_age_ms": 0.0,
+    "steps_ms": {
+      "paused": 1036,
+      "transcript": 1495,
+      "infer_start": 1570,
+      "first_action": 1995,
+      "released": 1995,
+      "acted": 2014
+    }
+  },
+  {
+    "clip": "e2e_back",
+    "system": "sequential",
+    "heard": "Take me back.",
+    "received": [
+      "Back"
+    ],
+    "correct": true,
+    "clean": true,
+    "latency_ms": 1951.0590999852866,
+    "actions": [
+      "click button \"Back\""
+    ],
+    "problems": [],
+    "retries": 0,
+    "screen_age_ms": 0.0,
+    "steps_ms": {
+      "paused": 1036,
+      "transcript": 1428,
+      "infer_start": 1508,
+      "first_action": 1932,
+      "released": 1932,
+      "acted": 1951
+    }
+  },
+  {
+    "clip": "e2e_help",
+    "system": "sequential",
+    "heard": "I need some help.",
+    "received": [
+      "Help"
+    ],
+    "correct": true,
+    "clean": true,
+    "latency_ms": 2228.3153999596834,
+    "actions": [
+      "click button \"Help\""
+    ],
+    "problems": [],
+    "retries": 0,
+    "screen_age_ms": 0.0,
+    "steps_ms": {
+      "paused": 1033,
+      "transcript": 1675,
+      "infer_start": 1755,
+      "first_action": 2207,
+      "released": 2207,
+      "acted": 2225
+    }
+  },
+  {
+    "clip": "e2e_correction",
+    "system": "sequential",
+    "heard": "Click settings, no wait, click downloads instead.",
+    "received": [
+      "Downloads"
+    ],
+    "correct": true,
+    "clean": true,
+    "latency_ms": 2070.4322999808937,
+    "actions": [
+      "click button \"Downloads\""
+    ],
+    "problems": [],
+    "retries": 0,
+    "screen_age_ms": 0.0,
+    "steps_ms": {
+      "paused": 1037,
+      "transcript": 1515,
+      "infer_start": 1595,
+      "first_action": 2007,
+      "released": 2007,
+      "acted": 2023
+    }
+  },
+  {
+    "clip": "e2e_downloads",
+    "system": "sequential-fast",
+    "heard": "Click the downloads button.",
+    "received": [
+      "Downloads"
+    ],
+    "correct": true,
+    "clean": true,
+    "latency_ms": 1298.034799983725,
+    "actions": [
+      "click button \"Downloads\""
+    ],
+    "problems": [],
+    "retries": 0,
+    "screen_age_ms": 0.0,
+    "steps_ms": {
+      "paused": 272,
+      "transcript": 660,
+      "infer_start": 745,
+      "first_action": 1224,
+      "released": 1224,
+      "acted": 1248
+    }
+  },
+  {
+    "clip": "e2e_settings",
+    "system": "sequential-fast",
+    "heard": "Go to settings.",
+    "received": [
+      "Downloads",
+      "Settings"
+    ],
+    "correct": true,
+    "clean": false,
+    "latency_ms": 1200.9316999465227,
+    "actions": [
+      "click button \"Settings\""
+    ],
+    "problems": [],
+    "retries": 0,
+    "screen_age_ms": 0.0,
+    "steps_ms": {
+      "paused": 267,
+      "transcript": 718,
+      "infer_start": 799,
+      "first_action": 1183,
+      "released": 1183,
+      "acted": 1203
+    }
+  },
+  {
+    "clip": "e2e_dark",
+    "system": "sequential-fast",
+    "heard": "Turn on dark mode.",
+    "received": [
+      "Dark mode"
+    ],
+    "correct": true,
+    "clean": true,
+    "latency_ms": 1221.216700039804,
+    "actions": [
+      "click checkbox \"Dark mode\""
+    ],
+    "problems": [],
+    "retries": 0,
+    "screen_age_ms": 0.0,
+    "steps_ms": {
+      "paused": 270,
+      "transcript": 680,
+      "infer_start": 760,
+      "first_action": 1201,
+      "released": 1201,
+      "acted": 1221
+    }
+  },
+  {
+    "clip": "e2e_saveas",
+    "system": "sequential-fast",
+    "heard": "Save this under a different name.",
+    "received": [
+      "Save As"
+    ],
+    "correct": true,
+    "clean": true,
+    "latency_ms": 1414.3316999543458,
+    "actions": [
+      "click button \"Save As\""
+    ],
+    "problems": [],
+    "retries": 0,
+    "screen_age_ms": 0.0,
+    "steps_ms": {
+      "paused": 259,
+      "transcript": 874,
+      "infer_start": 953,
+      "first_action": 1361,
+      "released": 1361,
+      "acted": 1381
+    }
+  },
+  {
+    "clip": "e2e_type",
+    "system": "sequential-fast",
+    "heard": "Type \"Hello World\" in the search box.",
+    "received": [
+      "Hello WorlHeHello Worllo Worldd",
+      "Hello WorlHeHello Worlllo Worldd",
+      "Hello WorlHeHello Worldllo Worldd"
+    ],
+    "correct": false,
+    "clean": false,
+    "latency_ms": null,
+    "actions": [
+      "click textbox \"Search\"",
+      "typed \"Hello World\""
+    ],
+    "problems": [],
+    "retries": 0,
+    "screen_age_ms": 0.0,
+    "steps_ms": {
+      "paused": 259,
+      "transcript": 739,
+      "infer_start": 818,
+      "first_action": 1260,
+      "released": 1260,
+      "acted": 1280
+    }
+  },
+  {
+    "clip": "e2e_next",
+    "system": "sequential-fast",
+    "heard": "Go to the next page.",
+    "received": [
+      "Next"
+    ],
+    "correct": true,
+    "clean": true,
+    "latency_ms": 1240.4017000226304,
+    "actions": [
+      "click button \"Next\""
+    ],
+    "problems": [],
+    "retries": 0,
+    "screen_age_ms": 0.0,
+    "steps_ms": {
+      "paused": 268,
+      "transcript": 664,
+      "infer_start": 731,
+      "first_action": 1149,
+      "released": 1149,
+      "acted": 1168
+    }
+  },
+  {
+    "clip": "e2e_refresh",
+    "system": "sequential-fast",
+    "heard": "Refresh the page.",
+    "received": [
+      "Refresh"
+    ],
+    "correct": true,
+    "clean": true,
+    "latency_ms": 1303.925299900584,
+    "actions": [
+      "click button \"Refresh\""
+    ],
+    "problems": [],
+    "retries": 0,
+    "screen_age_ms": 0.0,
+    "steps_ms": {
+      "paused": 258,
+      "transcript": 742,
+      "infer_start": 822,
+      "first_action": 1236,
+      "released": 1236,
+      "acted": 1250
+    }
+  },
+  {
+    "clip": "e2e_print",
+    "system": "sequential-fast",
+    "heard": "Print this page.",
+    "received": [
+      "Print"
+    ],
+    "correct": true,
+    "clean": true,
+    "latency_ms": 1239.1335000284016,
+    "actions": [
+      "click button \"Print\""
+    ],
+    "problems": [],
+    "retries": 0,
+    "screen_age_ms": 0.0,
+    "steps_ms": {
+      "paused": 270,
+      "transcript": 725,
+      "infer_start": 808,
+      "first_action": 1222,
+      "released": 1222,
+      "acted": 1237
+    }
+  },
+  {
+    "clip": "e2e_back",
+    "system": "sequential-fast",
+    "heard": "Take me back.",
+    "received": [
+      "Back"
+    ],
+    "correct": true,
+    "clean": true,
+    "latency_ms": 1223.1578999198973,
+    "actions": [
+      "click button \"Back\""
+    ],
+    "problems": [],
+    "retries": 0,
+    "screen_age_ms": 0.0,
+    "steps_ms": {
+      "paused": 271,
+      "transcript": 715,
+      "infer_start": 794,
+      "first_action": 1203,
+      "released": 1203,
+      "acted": 1223
+    }
+  },
+  {
+    "clip": "e2e_help",
+    "system": "sequential-fast",
+    "heard": "I need some help.",
+    "received": [
+      "Help"
+    ],
+    "correct": true,
+    "clean": true,
+    "latency_ms": 1209.443200030364,
+    "actions": [
+      "click button \"Help\""
+    ],
+    "problems": [],
+    "retries": 0,
+    "screen_age_ms": 0.0,
+    "steps_ms": {
+      "paused": 272,
+      "transcript": 710,
+      "infer_start": 787,
+      "first_action": 1184,
+      "released": 1184,
+      "acted": 1206
+    }
+  },
+  {
+    "clip": "e2e_correction",
+    "system": "sequential-fast",
+    "heard": "Click settings.",
+    "received": [
+      "Settings"
+    ],
+    "correct": false,
+    "clean": false,
+    "latency_ms": null,
+    "actions": [
+      "click button \"Settings\""
+    ],
+    "problems": [],
+    "retries": 0,
+    "screen_age_ms": 0.0,
+    "steps_ms": {
+      "paused": 270,
+      "transcript": 687,
+      "infer_start": 768,
+      "first_action": 1179,
+      "released": 1179,
+      "acted": 1195
+    }
+  },
+  {
+    "clip": "e2e_downloads",
+    "system": "agent",
+    "heard": "Click the downloads button.",
+    "received": [
+      "Downloads"
+    ],
+    "correct": true,
+    "clean": true,
+    "latency_ms": 466.3535999134183,
+    "actions": [
+      "click button \"Downloads\""
+    ],
+    "problems": [],
+    "retries": 0,
+    "screen_age_ms": 47,
+    "steps_ms": {
+      "paused": 110,
+      "transcript": 225,
+      "infer_start": 188,
+      "first_action": 405,
+      "released": 405,
+      "acted": 415
+    }
+  },
+  {
+    "clip": "e2e_settings",
+    "system": "agent",
+    "heard": "Go to settings.",
+    "received": [
+      "Settings"
+    ],
+    "correct": true,
+    "clean": true,
+    "latency_ms": 295.3973999246955,
+    "actions": [
+      "click button \"Settings\""
+    ],
+    "problems": [],
+    "retries": 0,
+    "screen_age_ms": 89,
+    "steps_ms": {
+      "paused": 102,
+      "transcript": 199,
+      "infer_start": 111,
+      "first_action": 285,
+      "released": 285,
+      "acted": 292
+    }
+  },
+  {
+    "clip": "e2e_dark",
+    "system": "agent",
+    "heard": "Turn on dark mode.",
+    "received": [
+      "Dark mode"
+    ],
+    "correct": true,
+    "clean": true,
+    "latency_ms": 359.665900003165,
+    "actions": [
+      "click checkbox \"Dark mode\""
+    ],
+    "problems": [],
+    "retries": 0,
+    "screen_age_ms": 30,
+    "steps_ms": {
+      "paused": 101,
+      "transcript": 213,
+      "infer_start": 182,
+      "first_action": 345,
+      "released": 345,
+      "acted": 359
+    }
+  },
+  {
+    "clip": "e2e_saveas",
+    "system": "agent",
+    "heard": "Save this under a different name.",
+    "received": [
+      "Save As"
+    ],
+    "correct": true,
+    "clean": true,
+    "latency_ms": 374.1947999224067,
+    "actions": [
+      "click button \"Save As\""
+    ],
+    "problems": [],
+    "retries": 0,
+    "screen_age_ms": 43,
+    "steps_ms": {
+      "paused": 106,
+      "transcript": 223,
+      "infer_start": 165,
+      "first_action": 327,
+      "released": 327,
+      "acted": 340
+    }
+  },
+  {
+    "clip": "e2e_type",
+    "system": "agent",
+    "heard": "Type \"Hello World\" in the search box.",
+    "received": [
+      "Hello WorlHeHello WorldHello Worllo Worldd",
+      "Hello WorlHeHello WorldHello Worlllo Worldd",
+      "Hello WorlHeHello WorldHello Worldllo Worldd"
+    ],
+    "correct": false,
+    "clean": false,
+    "latency_ms": null,
+    "actions": [
+      "click textbox \"Search\"",
+      "typed \"Hello World\""
+    ],
+    "problems": [],
+    "retries": 0,
+    "screen_age_ms": 15,
+    "steps_ms": {
+      "paused": 101,
+      "transcript": 228,
+      "infer_start": 179,
+      "first_action": 336,
+      "released": 336,
+      "acted": 352
+    }
+  },
+  {
+    "clip": "e2e_next",
+    "system": "agent",
+    "heard": "Go to the next page.",
+    "received": [
+      "Next"
+    ],
+    "correct": true,
+    "clean": true,
+    "latency_ms": 379.30400006007403,
+    "actions": [
+      "click button \"Next\""
+    ],
+    "problems": [],
+    "retries": 0,
+    "screen_age_ms": 57,
+    "steps_ms": {
+      "paused": 105,
+      "transcript": 195,
+      "infer_start": 114,
+      "first_action": 298,
+      "released": 298,
+      "acted": 307
+    }
+  },
+  {
+    "clip": "e2e_refresh",
+    "system": "agent",
+    "heard": "Refresh the page.",
+    "received": [
+      "Refresh"
+    ],
+    "correct": true,
+    "clean": true,
+    "latency_ms": 362.21429996658117,
+    "actions": [
+      "click button \"Refresh\""
+    ],
+    "problems": [],
+    "retries": 0,
+    "screen_age_ms": 15,
+    "steps_ms": {
+      "paused": 109,
+      "transcript": 246,
+      "infer_start": 172,
+      "first_action": 297,
+      "released": 297,
+      "acted": 308
+    }
+  },
+  {
+    "clip": "e2e_print",
+    "system": "agent",
+    "heard": "Print this page.",
+    "received": [
+      "Print"
+    ],
+    "correct": true,
+    "clean": true,
+    "latency_ms": 309.4562999904156,
+    "actions": [
+      "click button \"Print\""
+    ],
+    "problems": [],
+    "retries": 0,
+    "screen_age_ms": 23,
+    "steps_ms": {
+      "paused": 108,
+      "transcript": 242,
+      "infer_start": 146,
+      "first_action": 291,
+      "released": 291,
+      "acted": 306
+    }
+  },
+  {
+    "clip": "e2e_back",
+    "system": "agent",
+    "heard": "Take me back.",
+    "received": [
+      "Back"
+    ],
+    "correct": true,
+    "clean": true,
+    "latency_ms": 363.12479991465807,
+    "actions": [
+      "click button \"Back\""
+    ],
+    "problems": [],
+    "retries": 0,
+    "screen_age_ms": 24,
+    "steps_ms": {
+      "paused": 103,
+      "transcript": 259,
+      "infer_start": 190,
+      "first_action": 354,
+      "released": 354,
+      "acted": 363
+    }
+  },
+  {
+    "clip": "e2e_help",
+    "system": "agent",
+    "heard": "I need some help.",
+    "received": [
+      "Help"
+    ],
+    "correct": true,
+    "clean": true,
+    "latency_ms": 406.27390006557107,
+    "actions": [
+      "click button \"Help\""
+    ],
+    "problems": [],
+    "retries": 0,
+    "screen_age_ms": 84,
+    "steps_ms": {
+      "paused": 82,
+      "transcript": 248,
+      "infer_start": 207,
+      "first_action": 396,
+      "released": 396,
+      "acted": 403
+    }
+  },
+  {
+    "clip": "e2e_correction",
+    "system": "agent",
+    "heard": "No wait, Click downloads instead.",
+    "received": [
+      "Settings",
+      "Downloads"
+    ],
+    "correct": true,
+    "clean": false,
+    "latency_ms": 443.08979995548725,
+    "actions": [
+      "click button \"Downloads\""
+    ],
+    "problems": [
+      "can't undo: click button \"Settings\""
+    ],
+    "retries": 0,
+    "screen_age_ms": 41,
+    "steps_ms": {
+      "paused": 108,
+      "transcript": 212,
+      "infer_start": 180,
+      "first_action": 354,
+      "released": 354,
+      "acted": 394
+    }
+  }
+]

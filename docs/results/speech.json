@@ -1,0 +1,108 @@
+[
+  {
+    "clip": "downloads",
+    "mode": "manual",
+    "expected": "Open my downloads folder.",
+    "final": "Open my downloads folder.",
+    "cut_off": false,
+    "exact": true,
+    "partials": 4,
+    "final_ms": 159.4050000421703,
+    "settled_ms": 112.70870012231171
+  },
+  {
+    "clip": "search",
+    "mode": "manual",
+    "expected": "Click the search box and type weather in Delhi.",
+    "final": "Click the search box and type weather in Delhi.",
+    "cut_off": false,
+    "exact": true,
+    "partials": 7,
+    "final_ms": 122.48530006036162,
+    "settled_ms": null
+  },
+  {
+    "clip": "settings",
+    "mode": "manual",
+    "expected": "Go to settings and turn on dark mode.",
+    "final": "Go to settings and turn on dark mode.",
+    "cut_off": false,
+    "exact": true,
+    "partials": 5,
+    "final_ms": 124.48949995450675,
+    "settled_ms": 83.19819997996092
+  },
+  {
+    "clip": "correction",
+    "mode": "manual",
+    "expected": "Open the calculator, no wait, open notepad instead.",
+    "final": "Open the calculator. No wait. Open notepad instead.",
+    "cut_off": false,
+    "exact": true,
+    "partials": 10,
+    "final_ms": 154.85679998528212,
+    "settled_ms": 77.72459997795522
+  },
+  {
+    "clip": "scroll",
+    "mode": "manual",
+    "expected": "Scroll down and click the second link.",
+    "final": "Scroll down and click the 2nd link.",
+    "cut_off": false,
+    "exact": false,
+    "partials": 6,
+    "final_ms": 158.9143000310287,
+    "settled_ms": null
+  },
+  {
+    "clip": "downloads",
+    "mode": "vad",
+    "expected": "Open my downloads folder.",
+    "final": "Open my downloads folder.",
+    "cut_off": false,
+    "exact": true,
+    "partials": 5,
+    "final_ms": 476.7958000302315,
+    "settled_ms": 245.87680003605783
+  },
+  {
+    "clip": "search",
+    "mode": "vad",
+    "expected": "Click the search box and type weather in Delhi.",
+    "final": "Click the search box and type weather in Delhi.",
+    "cut_off": false,
+    "exact": true,
+    "partials": 8,
+    "final_ms": 535.9343000454828,
+    "settled_ms": null
+  },
+  {
+    "clip": "settings",
+    "mode": "vad",
+    "expected": "Go to settings and turn on dark mode.",
+    "final": "Go to settings and turn on dark mode.",
+    "cut_off": false,
+    "exact": true,
+    "partials": 6,
+    "final_ms": 543.1211000541225,
+    "settled_ms": 242.0765000861138
+  },
+  {
+    "clip": "correction",
+    "mode": "vad",
+    "expected": "Open the calculator, no wait, open notepad instead.",
+    "final": "Open the calculator.",
+    "cut_off": true
+  },
+  {
+    "clip": "scroll",
+    "mode": "vad",
+    "expected": "Scroll down and click the second link.",
+    "final": "Scroll down and click the 2nd link.",
+    "cut_off": false,
+    "exact": false,
+    "partials": 7,
+    "final_ms": 412.2711999807507,
+    "settled_ms": null
+  }
+]

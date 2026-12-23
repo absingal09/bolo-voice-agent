@@ -1,0 +1,18 @@
+{
+  "downloads": "Open my downloads folder.",
+  "search": "Click the search box and type weather in Delhi.",
+  "settings": "Go to settings and turn on dark mode.",
+  "correction": "Open the calculator, no wait, open notepad instead.",
+  "scroll": "Scroll down and click the second link.",
+  "e2e_downloads": "Click the downloads button.",
+  "e2e_settings": "Go to settings.",
+  "e2e_dark": "Turn on dark mode.",
+  "e2e_saveas": "Save this under a different name.",
+  "e2e_type": "Type hello world in the search box.",
+  "e2e_next": "Go to the next page.",
+  "e2e_refresh": "Refresh the page.",
+  "e2e_print": "Print this page.",
+  "e2e_back": "Take me back.",
+  "e2e_help": "I need some help.",
+  "e2e_correction": "Click settings, no wait, click downloads instead."
+}
